@@ -1,16 +1,15 @@
-## Hi there 👋
+### Data Analyst / продуктовый аналитик
 
-<!--
-**XxArchiver27/XxArchiver27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+SQL, Python, A/B-тесты, когортный анализ и юнит-экономика. Довожу анализ до решений для продукта.
 
-Here are some ideas to get you started:
+#### Проекты
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[streaming-analytics](https://github.com/XxArchiver27/streaming-analytics)** — сквозная продуктовая аналитика онлайн-кинотеатра на реальных данных Netflix Top 10 и IMDb: хранилище в ClickHouse, модели dbt, оркестрация Airflow, A/B-тест с CUPED, difference-in-differences, когорты и юнит-экономика каналов.
+
+#### Стек
+
+**Данные:** SQL (ClickHouse, PostgreSQL, MS SQL Server) · dbt · Airflow · Docker
+
+**Анализ:** Python (pandas, scipy, statsmodels, scikit-learn) · A/B-тесты, CUPED, bootstrap · квазиэксперименты
+
+**BI:** Power BI · Yandex DataLens · Tableau · Superset
