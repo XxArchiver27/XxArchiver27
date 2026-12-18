@@ -12,8 +12,12 @@ SQL, Python, A/B-тесты, когортный анализ и юнит-эко�
 
 #### Стек
 
-**Данные:** SQL (ClickHouse, PostgreSQL, MS SQL Server) · dbt · Airflow · Docker
+**Данные:** SQL (ClickHouse, PostgreSQL, MS SQL Server, DuckDB) · dbt · Airflow · Docker · Parquet
 
-**Анализ:** Python (pandas, scipy, statsmodels, scikit-learn) · A/B-тесты, CUPED, bootstrap · квазиэксперименты
+**Анализ:** Python (pandas, NumPy, SciPy, statsmodels) · A/B-тесты · CUPED · Bootstrap · Квазиэксперименты
+
+**Machine Learning:** scikit-learn · CatBoost · Feature Engineering · Классификация · Мониторинг дрейфа данных
 
 **BI:** Power BI · Yandex DataLens · Tableau · Superset
+
+**Разработка:** Git · GitHub Actions · FastAPI · REST API · pytest
