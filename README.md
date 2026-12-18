@@ -8,6 +8,8 @@ SQL, Python, A/B-тесты, когортный анализ и юнит-эко�
 
 **[clinical-trials-analytics](https://github.com/XxArchiver27/clinical-trials-analytics)** — почему клинические исследования не доходят до финиша: анализ 615 тыс. записей ClinicalTrials.gov в DuckDB и PostgreSQL, модели dbt с тестами, модель риска остановки, дашборды на GitHub Pages и в Yandex DataLens, еженедельное обновление в Airflow.
 
+**[finguard-data-platform](https://github.com/XxArchiver27/finguard-data-platform/tree/finguard-v3)** — банковский антифрод на синтетических данных. Сравнение четырёх стратегий отбора платежей на ручную проверку, оценка риска в CatBoost, анализ связей клиентов через общие устройства, витрины в DuckDB и dbt, нагрузочный тест на 1,26 млн транзакций. Демо по запросу.
+
 #### Стек
 
 **Данные:** SQL (ClickHouse, PostgreSQL, MS SQL Server) · dbt · Airflow · Docker
